@@ -1,0 +1,110 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Pure AMOLED Black Background -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M0,0h108v108h-108z"/>
+
+    <!-- Outer Tech Hexagon / Device Frame -->
+    <path
+        android:fillColor="#00151C"
+        android:pathData="M54,12 L88,31 L88,77 L54,96 L20,77 L20,31 Z"/>
+
+    <!-- Neon Cyan Outer Glow / Circuit Hexagon Border -->
+    <path
+        android:strokeWidth="2.5"
+        android:strokeColor="#00E5FF"
+        android:fillColor="#00000000"
+        android:pathData="M54,15 L85,32 L85,76 L54,93 L23,76 L23,32 Z"/>
+
+    <!-- App Identity: Split Display & Keypad Concept -->
+    <!-- Top Display Screen (Live Instant Result Preview Area) -->
+    <path
+        android:fillColor="#0B2226"
+        android:pathData="M30,26 h48 a4,4 0,0 1,4 4 v14 a4,4 0,0 1,-4 4 h-48 a4,4 0,0 1,-4 -4 v-14 a4,4 0,0 1,4 -4 z"/>
+    
+    <!-- Screen Accent Border -->
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#00E5FF"
+        android:fillColor="#00000000"
+        android:pathData="M30,26 h48 a4,4 0,0 1,4 4 v14 a4,4 0,0 1,-4 4 h-48 a4,4 0,0 1,-4 -4 v-14 a4,4 0,0 1,4 -4 z"/>
+
+    <!-- Live Calculation Wave / Result Indicator inside Screen -->
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#00FFCC"
+        android:fillColor="#00000000"
+        android:pathData="M36,37 L43,37 L47,31 L53,43 L57,35 L61,37 L72,37"/>
+
+    <!-- Keypad Matrix - Row 1 (Scientific / Memory / Backspace) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M30,51 h10 v8 h-10 z"/>
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M43,51 h10 v8 h-10 z"/>
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M56,51 h10 v8 h-10 z"/>
+    <path
+        android:fillColor="#FF2A6D"
+        android:pathData="M69,51 h9 v8 h-9 z"/>
+
+    <!-- Keypad Matrix - Row 2 (Digits & Operations) -->
+    <path
+        android:fillColor="#113F48"
+        android:pathData="M30,61 h10 v8 h-10 z"/>
+    <path
+        android:fillColor="#113F48"
+        android:pathData="M43,61 h10 v8 h-10 z"/>
+    <path
+        android:fillColor="#113F48"
+        android:pathData="M56,61 h10 v8 h-10 z"/>
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M69,61 h9 v18 h-9 z"/>
+
+    <!-- Keypad Matrix - Row 3 (Digits & Unit Converter Tab hint) -->
+    <path
+        android:fillColor="#113F48"
+        android:pathData="M30,71 h10 v8 h-10 z"/>
+    <path
+        android:fillColor="#113F48"
+        android:pathData="M43,71 h10 v8 h-10 z"/>
+    <path
+        android:fillColor="#113F48"
+        android:pathData="M56,71 h10 v8 h-10 z"/>
+
+    <!-- Keypad Matrix - Row 4 (Zero & Equals / Zero-Lag execution) -->
+    <path
+        android:fillColor="#113F48"
+        android:pathData="M30,81 h23 v8 h-23 z"/>
+    <path
+        android:fillColor="#00FFCC"
+        android:pathData="M56,81 h10 v8 h-10 z"/>
+    <path
+        android:fillColor="#05FFA1"
+        android:pathData="M69,81 h9 v8 h-9 z"/>
+
+    <!-- Cyberpunk Corner Accents & Node Connections -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M20,31 l-4,-4 v-6 h6 l4,4 z"/>
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M88,31 l4,-4 v-6 h-6 l-4,4 z"/>
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M20,77 l-4,4 v6 h6 l4,-4 z"/>
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M88,77 l4,4 v6 h-6 l-4,-4 z"/>
+
+    <!-- Floating Neon Nodes (Representing Instant History & Unit Converter Integration) -->
+    <path
+        android:fillColor="#00FFCC"
+        android:pathData="M52,6 h4 v4 h-4 z"/>
+    <path
+        android:fillColor="#FF2A6D"
+        android:pathData="M52,98 h4 v4 h-4 z"/>
+</vector>
